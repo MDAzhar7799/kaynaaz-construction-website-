@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piping Jobs | KAYNAAZ CONSTRUCTIONS</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!--  SINGLE NAVBAR (Remove the duplicate one) -->
+  <nav class="home-navbar">
+    <div class="nav-container">
+        <div class="Brand">
+            <img src="brand.png" alt="KAYNAAZ">
+            <span class="brand-text">kaynaaz.netlify.app</span>
+        </div>
+        
+        <!-- Mobile Menu Toggle -->
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+
+            <li class="dropdown">
+                <a href="services2.html" class="active dropdown-toggle">Services <i class="fas fa-chevron-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="services.html">Fabrication & Erection Structural Work</a></li>
+                    <li><a href="services1.html">Shutdown / Breakdown</a></li>
+                    <li><a href="services2.html">Piping Jobs</a></li>
+                    <li><a href="services3.html">Plant Maintenance</a></li>
+                    <li><a href="services4.html">Rotary</a></li>
+                </ul>
+            </li>
+
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="equipments.html">Equipments</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="home-services">
+    <div class="breadcrumb">
+      <a href="index.html" class="home-link">Home</a>
+      <span class="separator"> &gt; </span>
+      <span class="current-page">Piping Jobs</span>
+    </div>
+  </section>
+
+  <!-- Pipe SECTION -->
+  <section class="pipe-section">
+    <div class="pipe-content">
+      <h2>Kaynaaz constructions do the following work in piping jobs</h2>
+      <ul>
+        <li>Mild steel</li>
+        <li>Carbon steel gas piping</li>
+        <li>Hydraulic & pneumatic Piping</li>
+        <li>Tubing</li>
+      </ul>
+    </div>
+
+    <div class="pipe-image">
+      <img src="pipe.jpeg" alt="Pipe Work">
+    </div>
+  </section>
+
+  <!--  Floating Buttons -->
+  <div class="floating-buttons">
+    <a href="tel:+917795828031" class="call-float">
+      <i class="fas fa-phone"></i>
+    </a>
+    <a href="https://wa.me/917795828031" target="_blank" class="whatsapp-float">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer-section">
+    <div class="footer-logo">
+      <img src="brand.png" alt="KAYNAAZ CONSTRUCTIONS Logo">
+    </div>
+    <p class="footer-text">
+      © 2025 KAYNAAZ CONSTRUCTIONS. All Rights Reserved. <br>
+      Fabricated by <a href="https://azaria.in" target="_blank">Azaria.in</a>
+    </p>
+  </footer>
+
+  <!--  JavaScript for Mobile Navigation -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Mobile navigation functionality
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+        const dropdownToggles = document.querySelectorAll('.dropdown > a');
+        
+        if (mobileMenu) {
+            // Toggle main menu
+            mobileMenu.addEventListener('click', function() {
+                navMenu.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+            });
+            
+            // Toggle dropdowns on mobile
+            dropdownToggles.forEach(toggle => {
+                toggle.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 768) {
+                        e.preventDefault();
+                        const dropdown = this.parentElement;
+                        dropdown.classList.toggle('active');
+                    }
+                });
+            });
+            
+            // Close menu when clicking on a link
+            document.querySelectorAll('.nav-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                });
+            });
+            
+            // Close menu when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!navMenu.contains(e.target) && !mobileMenu.contains(e.target)) {
+                    navMenu.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                }
+            });
+        }
+    });
+  </script>
+
+</body>
+</html>

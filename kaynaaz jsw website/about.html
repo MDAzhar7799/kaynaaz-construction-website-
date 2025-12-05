@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Title | KAYNAAZ CONSTRUCTIONS</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+  <!--  SINGLE NAVBAR (Remove the duplicate one) -->
+  <nav class="home-navbar">
+    <div class="nav-container">
+        <div class="Brand">
+            <img src="brand.png" alt="KAYNAAZ">
+            <span class="brand-text">kaynaaz.netlify.app</span>
+        </div>
+        
+        <!-- Mobile Menu Toggle -->
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About Us</a></li>
+
+            <li class="dropdown">
+                <a href="services.html" class="dropdown-toggle">Services <i class="fas fa-chevron-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="services.html">Fabrication & Erection Structural Work</a></li>
+                    <li><a href="services1.html">Shutdown / Breakdown</a></li>
+                    <li><a href="services2.html">Piping Jobs</a></li>
+                    <li><a href="services3.html">Plant Maintenance</a></li>
+                    <li><a href="services4.html">Rotary</a></li>
+                </ul>
+            </li>
+
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="equipments.html">Equipments</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+  </nav>
+
+<!-- About Us -->
+<section class="home-about">
+  <div class="about-bg"></div>
+  <div class="breadcrumb">
+    <a href="index.html" class="home-link">Home</a>
+    <span class="separator"> &gt; </span>
+    <span class="current-page">About Us</span>
+  </div>
+  
+</section>
+
+ <!-- WHO WE ARE->Company Introduction Section -->
+<section class="company-section">
+    <div class="line">
+        <h1 class="company-introduce">WHO WE ARE</h1>
+        <h2 class="introduction">
+            Let us introduce our self as one of the leading contractors handling 
+            mechanical jobs in our industrial sector since the last 7 years. Our field 
+            of operations includes Erection, Alignment and Commissioning of Rotary Equipment's 
+            including refurbishing, Fabrication, Erection and Piping,Production Maintenance and 
+            Shutdown jobs related with Steel plants, Power Plants etc.
+
+    Established in 2019, KAYNAAZ CONSTRUCTIONS is engaged in Erection, Alignment, Testing and 
+    Commissioning Rotary Equipments together with Structural Fabrication and Erection and 
+    All Kinds of Piping etc., connected with different industrial projects in Karnataka and 
+    also in maintenance of running plants, production and shut down jobs.
+
+        </h2>
+    </div>
+
+    <!-- Company Logo -->
+    <div class="company-logo">
+        <img src="about-page.webp" alt="KAYNAAZ CONSTRUCTIONS Logo">
+    </div>
+</section>
+
+
+
+<!-- Founder Section -->
+<section class="contractor_owner">
+  <h1 class="founder-heading">FOUNDER</h1>
+
+  <div class="founder-container">
+    <!-- Left: Founder Image + Name -->
+    <div class="founder-left">
+      <img src="brand.png" alt="Founder Image" class="founder-image">
+      <h2 class="founder-name">MD MERAJ ALAM</h2>
+    </div>
+
+    <!-- Right: Mission & Vision Boxes -->
+    <div class="founder-right">
+      <div class="box mission-box">
+        <h3>Our Mission</h3>
+        <p>KAYNAAZ CONSTRUCTIONS will continue to move forward to become an example 
+            of a largest and leading construction firm in Karnataka and eventually the region, 
+            while delivering projects that consistently exceed customer satisfaction and international 
+            standards.</p>
+      </div>
+
+      <div class="box vision-box">
+        <h3>Our Vision</h3>
+        <p>KAYNAAZ CONSTRUCTIONS will continue to engage in quality works which offer superior 
+            facilities at a fair price, high standard of excellence, on-time delivery, safety 
+            and environmental concern. We are committed to our customers, employees, and the community.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Download Profile Section -->
+<section class="Profile">
+  <h1 class="download-title">Download our offline profile to know more about us.</h1>
+  
+  <a href="Kaynaaz-Profile.docx" download class="download-btn">
+    Download <span class="arrow">→</span>
+  </a>
+</section>
+
+<!--  Floating Buttons -->
+<div class="floating-buttons">
+  <a href="tel:+917795828031" class="call-float">
+    <i class="fas fa-phone"></i>
+  </a>
+  <a href="https://wa.me/917795828031" target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<!-- FOOTER SECTION -->
+<footer class="footer-section">
+    <div class="footer-logo">
+        <img src="brand.png" alt="KAYNAAZ CONSTRUCTIONS Logo">
+    </div>
+    <p class="footer-text">
+        © 2025 KAYNAAZ CONSTRUCTIONS. All Rights Reserved. <br>
+        Fabricated by <a href="https://azaria.in" target="_blank">Azaria.in</a>
+    </p>
+</footer>
+
+<!--  JavaScript for Mobile Navigation -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Mobile navigation functionality
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navMenu = document.querySelector('.nav-menu');
+    const dropdownToggles = document.querySelectorAll('.dropdown > a');
+    
+    if (mobileMenu) {
+        // Toggle main menu
+        mobileMenu.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        });
+        
+        // Toggle dropdowns on mobile
+        dropdownToggles.forEach(toggle => {
+            toggle.addEventListener('click', function(e) {
+                if (window.innerWidth <= 768) {
+                    e.preventDefault();
+                    const dropdown = this.parentElement;
+                    dropdown.classList.toggle('active');
+                }
+            });
+        });
+        
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenu.classList.remove('active');
+            });
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!navMenu.contains(e.target) && !mobileMenu.contains(e.target)) {
+                navMenu.classList.remove('active');
+                mobileMenu.classList.remove('active');
+            }
+        });
+    }
+});
+</script>
+
+</body>
+</html>
